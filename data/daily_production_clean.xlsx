@@ -1,0 +1,11 @@
+date | shift | pit | truck_id | loader_id | trip_count | tonnage | fuel_liter | rain_flag
+2025-08-01 | Day   | PIT_A | DT-01 | EX-01 | 12 | 360 | 96 | No
+2025-08-01 | Day   | PIT_A | DT-02 | EX-01 | 11 | 330 | 90 | No
+2025-08-01 | Day   | PIT_B | DT-03 | EX-02 | 10 | 300 | 85 | No
+2025-08-01 | Day   | PIT_B | DT-04 | EX-02 | 13 | 390 | 100 | No
+2025-08-01 | Day   | PIT_A | DT-05 | EX-01 | 12 | 360 | 95 | No
+2025-08-01 | Night | PIT_A | DT-01 | EX-01 | 10 | 300 | 92 | Yes
+2025-08-01 | Night | PIT_A | DT-02 | EX-01 | 9  | 270 | 88 | Yes
+2025-08-01 | Night | PIT_B | DT-03 | EX-02 | 8  | 240 | 80 | Yes
+2025-08-01 | Night | PIT_B | DT-04 | EX-02 | 9  | 270 | 85 | Yes
+2025-08-01 | Night | PIT_A | DT-05 | EX-01 | 10 | 300 | 90 | Yes
